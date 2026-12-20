@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "sounds": [
+    {
+      "name": "alex__modern-ui-click-1_3",
+      "file": "alex__modern-ui-click-1_3.wav",
+      "category": "UI clicks",
+      "duration": 0.463,
+      "size": 163546,
+      "sha256": "9bb44442a465a183fd358cf3f29be8921cfa2a5e86a3b23a386e56901b4f5260",
+      "creator": "alex",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "button-press-interaction-1",
+      "file": "button-press-interaction-1.wav",
+      "category": "Buttons",
+      "duration": 1.719,
+      "size": 606492,
+      "sha256": "c62fb88d34942d35c5b3fb9b7b679c41c05d03309db076a0bc986a728ab94f78",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "button-press-interaction-2",
+      "file": "button-press-interaction-2.wav",
+      "category": "Buttons",
+      "duration": 0.144,
+      "size": 50978,
+      "sha256": "cf8918d76b347cc7bf1da0df4f076876ec7aa0f17b0f6543c031b6b5cb2bbdb0",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "modern-ui-click-1",
+      "file": "modern-ui-click-1.wav",
+      "category": "UI clicks",
+      "duration": 0.099,
+      "size": 35098,
+      "sha256": "36b07d0388228a641d36ce495550687ba99e7cf211be029e7dc0c2bad5c2d5d4",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "modern-ui-click-1_2",
+      "file": "modern-ui-click-1_2.wav",
+      "category": "UI clicks",
+      "duration": 0.511,
+      "size": 180706,
+      "sha256": "741446e966a245c3b0dd605964da09df67f86ea0ce69e8b27fd2c1ced59bf8c7",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "modern-ui-click-1_4",
+      "file": "modern-ui-click-1_4.wav",
+      "category": "UI clicks",
+      "duration": 0.751,
+      "size": 265188,
+      "sha256": "a00b6b7c4d43a7141bfaa1737df1295e4c6ac8df92bf2dcca037ea9501d5beaf",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    },
+    {
+      "name": "modern-ui-click-1_4_2",
+      "file": "modern-ui-click-1_4_2.wav",
+      "category": "UI clicks",
+      "duration": 0.751,
+      "size": 265188,
+      "sha256": "a00b6b7c4d43a7141bfaa1737df1295e4c6ac8df92bf2dcca037ea9501d5beaf",
+      "creator": "",
+      "licence": "",
+      "source_url": ""
+    }
+  ]
+}
